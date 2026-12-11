@@ -1,0 +1,140 @@
+{
+  "students": [
+    {
+      "name": "Priya",
+      "course": "python",
+      "age": 21,
+      "location": "hyderabad",
+      "marks": 92,
+      "isPresent": true,
+      "id": "2"
+    },
+    {
+      "name": "Arjun",
+      "course": "Python",
+      "age": 23,
+      "location": "Chennai",
+      "marks": 76,
+      "isPresent": true,
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Sneha",
+      "course": "Full Stack Java",
+      "age": 22,
+      "location": "Tirupati",
+      "marks": 88,
+      "isPresent": true
+    },
+    {
+      "name": "Kiran",
+      "course": "Web Development",
+      "age": 24,
+      "location": "Vijayawada",
+      "marks": "80",
+      "isPresent": false,
+      "id": "5"
+    },
+    {
+      "name": "Divya m",
+      "course": "React JS",
+      "age": "23",
+      "location": "Mysore",
+      "marks": 95,
+      "isPresent": "false",
+      "id": "6"
+    },
+    {
+      "id": "7",
+      "name": "Manoj",
+      "course": "Java",
+      "age": 22,
+      "location": "Pune",
+      "marks": 72,
+      "isPresent": true
+    },
+    {
+      "name": "Anjali",
+      "course": "Python",
+      "age": 21,
+      "location": "Mumbai",
+      "marks": 81,
+      "isPresent": false,
+      "id": "8"
+    },
+    {
+      "id": "9",
+      "name": "Vikram",
+      "course": "Full Stack Java",
+      "age": 23,
+      "location": "Delhi",
+      "marks": 90,
+      "isPresent": true
+    },
+    {
+      "id": "10",
+      "name": "Meena",
+      "course": "Web Development",
+      "age": 22,
+      "location": "Hyderabad",
+      "marks": 78,
+      "isPresent": true
+    },
+    {
+      "name": "Lee",
+      "course": "java",
+      "age": "25",
+      "location": "Tirupati",
+      "marks": "90",
+      "isPresent": "true",
+      "id": "yIYJiDXIHEY"
+    },
+    {
+      "name": "mani",
+      "course": "python",
+      "age": "23",
+      "location": "banglore",
+      "marks": "98",
+      "isPresent": false,
+      "id": "BuvKcy8Z7XI"
+    },
+    {
+      "name": "pooji",
+      "course": "java",
+      "age": "24",
+      "location": "kadapa",
+      "marks": "87",
+      "isPresent": "true",
+      "id": "2ytN68sBYbo"
+    },
+    {
+      "name": "Arjun",
+      "course": "Python",
+      "age": "26",
+      "location": "Chennai",
+      "marks": 76,
+      "isPresent": false,
+      "id": "fFiOApK6Dck"
+    },
+    {
+      "name": "manju",
+      "course": "mern",
+      "age": "23",
+      "location": "kadapa",
+      "marks": "68",
+      "isPresent": true,
+      "id": "0EvDXyBFLtk"
+    },
+    {
+      "name": "bhavana",
+      "course": "mern",
+      "age": "23",
+      "location": "kadapa",
+      "marks": "87",
+      "isPresent": false,
+      "id": "F5vHkrD0dvE"
+    }
+  ]
+ 
+}
